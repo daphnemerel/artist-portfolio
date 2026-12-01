@@ -1,7 +1,8 @@
 ---
 # Nederlandse teksten bij index.md (CONCEPT, door Claude vertaald). images: in dezelfde volgorde als index.md.
 medium: Mixed media op doek
-price: N.T.B.
+availability: Beschikbaar
+price: "€ 395"
 images:
   - alt: >-
       Een liggend doek in roze, brons en bordeaux: grillige, rotsachtige richels met veel reliëf

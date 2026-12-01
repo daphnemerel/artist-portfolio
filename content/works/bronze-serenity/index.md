@@ -1,10 +1,11 @@
 ---
-# Details from Daphne's Instagram post (Nov 2026) and chat. Availability and price still to be confirmed.
+# Details from Daphne's Instagram post (Nov 2026) and chat. Availability and price confirmed by Daphne, Dec 2026.
 title: "Bronze Serenity"
 year: 2026
 medium: Mixed media on canvas
 dimensions: 90 × 70 cm
-price: TBC
+availability: Available
+price: "€395"
 number: 7
 featured: true
 images:
