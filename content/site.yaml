@@ -38,14 +38,12 @@ bio:
 # Short introduction on the homepage, beside the portrait (Daphne's own text, first person).
 intro:
   nl: >-
-    Mijn naam is Daphne Merel, Nederlandse kunstenares in opdracht en vrij werk, en mijn passie ligt
-    in alles wat creatief is. De kleine dingen die mij opvallen, leg ik graag vast in mijn
-    schilderijen en tekeningen.
+    Mijn naam is Daphne Merel, Nederlandse kunstenares in opdracht en vrij werk. De kleine dingen die
+    mij opvallen, leg ik graag vast in mijn schilderijen en tekeningen.
   # DRAFT translation by Claude of Daphne's Dutch text, to be reviewed by Daphne.
   en: >-
-    My name is Daphne Merel, a Dutch artist working on commissions and independent work, and my
-    passion lies in everything creative. I like to capture the small things that catch my eye in my
-    paintings and drawings.
+    My name is Daphne Merel, a Dutch artist working on commissions and independent work. I like to
+    capture the small things that catch my eye in my paintings and drawings.
 
 # Highlighted on the homepage between Socials and Recent works. Remove to hide it.
 highlight:
